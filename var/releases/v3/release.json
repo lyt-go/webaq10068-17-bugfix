@@ -1,0 +1,23 @@
+{
+  "version": "v3",
+  "debug": false,
+  "builtAt": "2026-12-09T15:51:37.893Z",
+  "pages": {
+    "dashboard": {
+      "html": "index.html",
+      "assets": [
+        "assets/app-DcvOsAZ9.js",
+        "assets/app-bV8TtSRf.css",
+        "assets/reporter-DPo4SBhH.js"
+      ]
+    },
+    "briefing": {
+      "html": "desk.html",
+      "assets": [
+        "assets/desk-BIDb3UdH.js",
+        "assets/reporter-DPo4SBhH.js"
+      ]
+    }
+  },
+  "maps": []
+}

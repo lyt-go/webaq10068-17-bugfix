@@ -92,6 +92,9 @@ desktop.ini
 *.pid
 *.seed
 
+# ===== 发布产物与内部调试资料（发布边界：不入库）=====
+/var/
+
 # BEGIN LOCAL BUILD EXCLUSIONS
 **/.git/**
 **/.hg/**

@@ -1,0 +1,27 @@
+{
+  "version": "v2",
+  "debug": true,
+  "builtAt": "2026-12-09T15:51:02.371Z",
+  "pages": {
+    "dashboard": {
+      "html": "index.html",
+      "assets": [
+        "assets/app-DPtM9ntq.js",
+        "assets/app-bV8TtSRf.css",
+        "assets/reporter-Dmjs3Dqc.js"
+      ]
+    },
+    "briefing": {
+      "html": "desk.html",
+      "assets": [
+        "assets/desk-BZdkxyyv.js",
+        "assets/reporter-Dmjs3Dqc.js"
+      ]
+    }
+  },
+  "maps": [
+    "assets/app-DPtM9ntq.js.map",
+    "assets/desk-BZdkxyyv.js.map",
+    "assets/reporter-Dmjs3Dqc.js.map"
+  ]
+}

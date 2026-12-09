@@ -1,0 +1,18 @@
+{
+  "name": "script-guard-desk-ops",
+  "version": "1.0.0",
+  "private": true,
+  "description": "发布管线、公开站点服务与内部故障定位值班台",
+  "type": "module",
+  "scripts": {
+    "release": "node release.mjs",
+    "upload-materials": "node upload-materials.mjs",
+    "serve:public": "node public-server.mjs",
+    "serve:internal": "node internal-server.mjs",
+    "verify": "node verify.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.1",
+    "playwright-core": "^1.49.1"
+  }
+}

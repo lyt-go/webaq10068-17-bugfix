@@ -38,6 +38,26 @@ cd frontend
 npm run build
 ```
 
+## 发布边界（公开资产 / 调试资料）
+
+公开站点只提供两个页面（看板 `/`、现场简报 `/desk.html`）；SourceMap 等调试资料
+**不进入公开目录**，直接请求一律 404。发布与值班工具在 `ops/`：
+
+```text
+ops/
+├── release.mjs            发布：构建 → 拆分公开资产与调试资料 → 原子切换版本
+├── upload-materials.mjs   调试资料补送入内部库（资料晚到的场景）
+├── public-server.mjs      公开站点（http://127.0.0.1:5173/），接收故障上报
+├── internal-server.mjs    内部值班台（http://127.0.0.1:5174/），按版本定位故障
+└── verify.mjs             端到端验证（真实浏览器跑两次发布全流程）
+```
+
+- 发布：`node ops/release.mjs --version v1`（带调试资料）；`--no-debug` 普通构建；
+  `--defer-materials` 表示公开资产先发、调试资料稍后由 `upload-materials.mjs` 补送。
+- 故障按页面版本归档：旧版本页面迟到的故障仍用旧版调试资料定位；资料未到齐时
+  故障在值班台显示「待定位」，到齐后同一条故障可接着定位。
+- 一键验证：`node ops/verify.mjs`。
+
 ## 业务模块
 
 | 模块 | 目录 | 业务对象 | 主要字段 |

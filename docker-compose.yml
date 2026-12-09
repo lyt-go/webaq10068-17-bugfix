@@ -1,5 +1,6 @@
 services:
-  frontend:
-    build: ./frontend
+  web:
+    build: .
     ports:
-      - "5173:5173"
+      - "5173:5173"              # 公开站点
+      - "127.0.0.1:5174:5174"    # 内部值班台只绑回环
